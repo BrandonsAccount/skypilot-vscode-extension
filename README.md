@@ -1,4 +1,4 @@
-<h3 align="center"><img src="images/skypilot-logo.png" height="32"><br>A VS Code Extension</h3>
+<h3 align="center"><img src="images/skypilot-logo.png" height="64"><br>SkyPilot VS Code Extension</h3>
 <!-- https://raw.githubusercontent.com/brandonsaccount/skypilot-vscode-extension/rough-in-skypilot-provider/ -->
 <p align="center">
     <a href="https://marketplace.visualstudio.com/items?itemName=feiskyer.chatgpt-copilot" alt="Marketplace version">
