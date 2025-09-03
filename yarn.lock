@@ -102,16 +102,7 @@
     eventsource-parser "^3.0.3"
     zod-to-json-schema "^3.24.1"
 
-"@ai-sdk/provider-utils@^2.0.0", "@ai-sdk/provider-utils@^2.1.8":
-  version "2.2.7"
-  resolved "https://registry.yarnpkg.com/@ai-sdk/provider-utils/-/provider-utils-2.2.7.tgz#2030c7104ce9f0831b6e78476571bf376cff68d6"
-  integrity sha512-kM0xS3GWg3aMChh9zfeM+80vEZfXzR3JEUBdycZLtbRZ2TRT8xOj3WodGHPb06sUK5yD7pAXC/P7ctsi2fvUGQ==
-  dependencies:
-    "@ai-sdk/provider" "1.1.3"
-    nanoid "^3.3.8"
-    secure-json-parse "^2.7.0"
-
-"@ai-sdk/provider-utils@^2.2.8":
+"@ai-sdk/provider-utils@^2.0.0", "@ai-sdk/provider-utils@^2.2.8":
   version "2.2.8"
   resolved "https://registry.yarnpkg.com/@ai-sdk/provider-utils/-/provider-utils-2.2.8.tgz#ad11b92d5a1763ab34ba7b5fc42494bfe08b76d1"
   integrity sha512-fqhG+4sCVv8x7nFzYnFo19ryhAa3w096Kmc3hWxMQfW/TubPOmt3A6tYZhl4mUfQWWQMsuSkLrtjlWuXBVSGQA==
@@ -120,7 +111,16 @@
     nanoid "^3.3.8"
     secure-json-parse "^2.7.0"
 
-"@ai-sdk/provider@1.1.3", "@ai-sdk/provider@^1.0.0", "@ai-sdk/provider@^1.0.7", "@ai-sdk/provider@^1.1.3":
+"@ai-sdk/provider-utils@^3.0.1":
+  version "3.0.7"
+  resolved "https://registry.yarnpkg.com/@ai-sdk/provider-utils/-/provider-utils-3.0.7.tgz#981c4bd9f051ceffa04798dda881b02d95d5cef9"
+  integrity sha512-o3BS5/t8KnBL3ubP8k3w77AByOypLm+pkIL/DCw0qKkhDbvhCy+L3hRTGPikpdb8WHcylAeKsjgwOxhj4cqTUA==
+  dependencies:
+    "@ai-sdk/provider" "2.0.0"
+    "@standard-schema/spec" "^1.0.0"
+    eventsource-parser "^3.0.5"
+
+"@ai-sdk/provider@1.1.3", "@ai-sdk/provider@^1.0.0", "@ai-sdk/provider@^1.1.3":
   version "1.1.3"
   resolved "https://registry.yarnpkg.com/@ai-sdk/provider/-/provider-1.1.3.tgz#ebdda8077b8d2b3f290dcba32c45ad19b2704681"
   integrity sha512-qZMxYJ0qqX/RfnuIaab+zp8UAeJn/ygXXAffR5I4N0n1IrvA6qBsjc8hXLmBiMV2zoXlifkacF7sEFnYnjBcqg==
@@ -184,7 +184,7 @@
   dependencies:
     "@azu/format-text" "^1.0.1"
 
-"@azure-rest/ai-inference@^1.0.0-beta.5":
+"@azure-rest/ai-inference@^1.0.0-beta.6":
   version "1.0.0-beta.6"
   resolved "https://registry.yarnpkg.com/@azure-rest/ai-inference/-/ai-inference-1.0.0-beta.6.tgz#0d9e4f0cdce67de5c1090dd4538f59eed6f9303d"
   integrity sha512-j5FrJDTHu2P2+zwFVe5j2edasOIhqkFj+VkDjbhGkQuOoIAByF0egRkgs0G1k03HyJ7bOOT9BkRF7MIgr/afhw==
@@ -263,10 +263,10 @@
     https-proxy-agent "^7.0.0"
     tslib "^2.6.2"
 
-"@azure/core-sse@^2.1.3":
-  version "2.2.0"
-  resolved "https://registry.yarnpkg.com/@azure/core-sse/-/core-sse-2.2.0.tgz#7afd45a16529bbf2f46ffaacfdd67073265daf6f"
-  integrity sha512-6Xg/CeW0jRyMoWt+puw2x6Qqkml3tr76Cn/oA9goIcUXtsi3ngmTwCVbwqkUWfhsOfo4F+78LGgiswSxTHN0sg==
+"@azure/core-sse@^2.3.0":
+  version "2.3.0"
+  resolved "https://registry.yarnpkg.com/@azure/core-sse/-/core-sse-2.3.0.tgz#311895f194f9b4f6e3b96bfb1f6f28ef79b3edbd"
+  integrity sha512-jKhPpdDbVS5GlpadSKIC7V6Q4P2vEcwXi1c4CLTXs01Q/PAITES9v5J/S73+RtCMqQpsX0jGa2yPWwXi9JzdgA==
   dependencies:
     tslib "^2.6.2"
 
@@ -1201,16 +1201,16 @@
     tar-fs "^3.1.0"
     yargs "^17.7.2"
 
-"@quail-ai/azure-ai-provider@^1.2.0":
-  version "1.2.0"
-  resolved "https://registry.yarnpkg.com/@quail-ai/azure-ai-provider/-/azure-ai-provider-1.2.0.tgz#ef947fae16e627348fd3b9ff4bbd4adf66cf2b86"
-  integrity sha512-NH0or8JdQsf4I6wZM+nRwxgMBZXqej1PdL5Ixy15x1ghLQcmTV1IVJ0b5rZRZltFOxJfYFJdF4Bse/VkFQGE4Q==
+"@quail-ai/azure-ai-provider@^2.0.0":
+  version "2.0.0"
+  resolved "https://registry.yarnpkg.com/@quail-ai/azure-ai-provider/-/azure-ai-provider-2.0.0.tgz#f1b4a85e885369e53509b7d28addad2eb1f54b3a"
+  integrity sha512-PPEbRlCwhfTloDgtyH91xGf/OHzEZfKWgu1tDOlCSdu23WhlV8t+1ZPA6AC2Ru9+Yfpm0c9gd993/kuRQEKpAA==
   dependencies:
-    "@ai-sdk/provider" "^1.0.7"
-    "@ai-sdk/provider-utils" "^2.1.8"
-    "@azure-rest/ai-inference" "^1.0.0-beta.5"
-    "@azure/core-sse" "^2.1.3"
-    zod "^3.24.2"
+    "@ai-sdk/provider" "^2.0.0"
+    "@ai-sdk/provider-utils" "^3.0.1"
+    "@azure-rest/ai-inference" "^1.0.0-beta.6"
+    "@azure/core-sse" "^2.3.0"
+    zod "^4.0.17"
 
 "@rollup/rollup-android-arm-eabi@4.46.2":
   version "4.46.2"
@@ -3210,6 +3210,11 @@ eventsource-parser@^3.0.1:
   version "3.0.1"
   resolved "https://registry.yarnpkg.com/eventsource-parser/-/eventsource-parser-3.0.1.tgz#5e358dba9a55ba64ca90da883c4ca35bd82467bd"
   integrity sha512-VARTJ9CYeuQYb0pZEPbzi740OWFgpHe7AYJ2WFZVnUDUQp5Dk2yJUgF36YsZ81cOyxT0QxmXD2EQpapAouzWVA==
+
+eventsource-parser@^3.0.5:
+  version "3.0.6"
+  resolved "https://registry.yarnpkg.com/eventsource-parser/-/eventsource-parser-3.0.6.tgz#292e165e34cacbc936c3c92719ef326d4aeb4e90"
+  integrity sha512-Vo1ab+QXPzZ4tCa8SwIHJFaSzy4R6SHf7BY79rFBDf0idraZWAkYrDjDj8uWaSm3S2TK+hJ7/t1CEmZ7jXw+pg==
 
 eventsource@^3.0.2:
   version "3.0.6"
@@ -6846,15 +6851,15 @@ zod-to-json-schema@^3.24.1:
   resolved "https://registry.yarnpkg.com/zod-to-json-schema/-/zod-to-json-schema-3.24.5.tgz#d1095440b147fb7c2093812a53c54df8d5df50a3"
   integrity sha512-/AuWwMP+YqiPbsJx5D6TfgRTc4kTLjsh5SOcd4bLsfUg2RcEXrFMJl1DGgdHy2aCfsIA/cr/1JM0xcB2GZji8g==
 
-zod@^3.23.8, zod@^3.24.1, zod@^3.24.2:
+zod@^3.23.8, zod@^3.24.1:
   version "3.24.2"
   resolved "https://registry.yarnpkg.com/zod/-/zod-3.24.2.tgz#8efa74126287c675e92f46871cfc8d15c34372b3"
   integrity sha512-lY7CDW43ECgW9u1TcT3IoXHflywfVqDYze4waEz812jR/bZ8FHDsl7pFQoSZTz5N+2NqRXs8GBwnAwo3ZNxqhQ==
 
-zod@^4.0.15:
-  version "4.0.15"
-  resolved "https://registry.yarnpkg.com/zod/-/zod-4.0.15.tgz#198c13a792ea7d9509396a22457d86aa2b47b065"
-  integrity sha512-2IVHb9h4Mt6+UXkyMs0XbfICUh1eUrlJJAOupBHUhLRnKkruawyDddYRCs0Eizt900ntIMk9/4RksYl+FgSpcQ==
+zod@^4.0.15, zod@^4.0.17:
+  version "4.1.5"
+  resolved "https://registry.yarnpkg.com/zod/-/zod-4.1.5.tgz#7a21fc3178928ede50a28f7d0db4414c4cdb0161"
+  integrity sha512-rcUUZqlLJgBC33IT3PNMgsCq6TzLQEG/Ei/KTCU0PedSWRMAXoOUN+4t/0H+Q8bdnLPdqUYnvboJT0bn/229qg==
 
 zwitch@^2.0.0:
   version "2.0.4"
